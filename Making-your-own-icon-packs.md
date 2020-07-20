@@ -64,7 +64,7 @@ Graphic definition objects are defined in the following way:
 
 * style: Used for HeartbeatNoteGenerator, not required
 * src_path: Ditto, can safely be unused
-* target_path: Target path for the graphic relative to the icon_pack, this is the same path that should be defined in the atlas.json for the graphic
+* target_path: Target path for the graphic relative to the icon_pack, this is the same path that should be defined in the atlas.json for the graphic, keep in mind you should use the graphic's name without the extension for this.
 
 ## Example
 
@@ -108,6 +108,8 @@ For building atlases, an script is used this script is included for reference as
 `atlasify -ast -o atlas.png -p 2 --trim --extrude 1 -m 1024,1024 --save <your_notes_folder>`
 
 <your_notes_folder> should be the notes folder we talked about earlier.
+
+Please ensure your graphics are only PNGs with a .png extension, else the game won't recognize them.
 
 # Loading in the game
 
