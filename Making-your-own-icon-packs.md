@@ -14,7 +14,7 @@ You should create a notes folder next to your icon_pack.json for convenience and
 
 # icon_pack.json
 
-The icon_pack.json is also used by HeartbeatNoteGenerator to build the game's graphics from simple shape SVGs, so some keys can be ignored, this will be noted where possible.
+The icon_pack.json has a dual purpose: it is also used by HeartbeatNoteGenerator to build the game's graphics from simple shape SVGs, so some keys can be ignored, this will be noted where possible.
 
 HeartbeatNoteGenerator is a very hacky bespoke script, so I don't recommend using it unless you want to copy PH's note style.
 
@@ -77,43 +77,29 @@ Graphic definition objects are defined in the following way:
                 "uses_custom_shadow": true,
                 "src": {
                     "note": {
-                        "style": "normal",
-                        "src_path": "notes/Left",
                         "target_path": "notes/Left"
                     },
                     "target": {
-                        "style": "target",
-                        "src_path": "notes/Left",
                         "target_path": "notes/Left_target"
                     },
                     "hold_target": {
-                        "style": "hold_target",
-                        "src_path": "notes/Left",
                         "target_path": "notes/Left_hold_target"
                     },
                     "multi_note": {
-                        "style": "multi_note",
-                        "src_path": "notes/Left",
                         "target_path": "notes/Left_multi_note"
                     },
                     "multi_note_target": {
-                        "style": "multi_note_target",
-                        "src_path": "notes/Left",
                         "target_path": "notes/Left_multi_note_target"
                     },
                     "double_target": {
-                        "style": "target_with_fill_color",
-                        "src_path": "notes/Double_left",
                         "target_path": "notes/Double_left_target"
                     },
                     "double_note": {
-                        "style": "normal",
-                        "src_path": "notes/Double_left",
                         "target_path": "notes/Double_letf"
                     }
                 }
-            },
-    }
+            }
+        }
 # Atlasify pipeline
 Below we describe the pipeline used when actually developing the game, this is an example but you might use it as a starting point.
 
