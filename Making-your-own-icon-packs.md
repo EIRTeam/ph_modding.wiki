@@ -8,7 +8,7 @@ Generally in order to be able to use an icon pack, only three things are require
 
 An example of a complete icon pack is included in this repository, you might use it as reference.
 
-Atlases should be power of two images, also they should include 
+Atlases should be power of two images.
 
 You should create a notes folder next to your icon_pack.json for convenience and for easy building using atlasify, it is not required to include this folder with the pack though.
 
