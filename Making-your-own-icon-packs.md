@@ -116,4 +116,4 @@ In order to load icon packs in the game you should place them in <your_user_fold
 Currently icon packs cannot be hot reloaded, a full game reset is necessary.
 
 # Some notes
-* If a note type is missing the fallback icon pack is used instead, this is the same icon pack included in this release.
+* If a note type is missing the fallback icon pack is used instead, this is the same icon pack included in this repository.
