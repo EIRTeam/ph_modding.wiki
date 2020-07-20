@@ -66,7 +66,55 @@ Graphic definition objects are defined in the following way:
 * src_path: Ditto, can safely be unused
 * target_path: Target path for the graphic relative to the icon_pack, this is the same path that should be defined in the atlas.json for the graphic
 
-# Project Heartbeat pipeline
+## Example
+
+    {
+        "name": "Arrows",
+        "graphics": {
+            "LEFT": {
+                "color": "#f971d3",
+                "shadow_color": "#f5a0de",
+                "uses_custom_shadow": true,
+                "src": {
+                    "note": {
+                        "style": "normal",
+                        "src_path": "notes/Left",
+                        "target_path": "notes/Left"
+                    },
+                    "target": {
+                        "style": "target",
+                        "src_path": "notes/Left",
+                        "target_path": "notes/Left_target"
+                    },
+                    "hold_target": {
+                        "style": "hold_target",
+                        "src_path": "notes/Left",
+                        "target_path": "notes/Left_hold_target"
+                    },
+                    "multi_note": {
+                        "style": "multi_note",
+                        "src_path": "notes/Left",
+                        "target_path": "notes/Left_multi_note"
+                    },
+                    "multi_note_target": {
+                        "style": "multi_note_target",
+                        "src_path": "notes/Left",
+                        "target_path": "notes/Left_multi_note_target"
+                    },
+                    "double_target": {
+                        "style": "target_with_fill_color",
+                        "src_path": "notes/Double_left",
+                        "target_path": "notes/Double_left_target"
+                    },
+                    "double_note": {
+                        "style": "normal",
+                        "src_path": "notes/Double_left",
+                        "target_path": "notes/Double_letf"
+                    }
+                }
+            },
+    }
+# Atlasify pipeline
 Below we describe the pipeline used when actually developing the game, this is an example but you might use it as a starting point.
 
 For building atlases, an script is used this script is included for reference as build_atlases.py in the scripts folder in this repository, however this script also includes shadow baking code, generally all you need to know is that we call atlasify with the following params from your icon pack's folder (where your icon_pack.json resides):
