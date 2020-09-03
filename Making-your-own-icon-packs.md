@@ -1,5 +1,11 @@
 This page explains how to write your own icon packs, so you can make your own note icons.
 
+# Simpler method
+
+A simpler way to create your own icon packs is simply to edit the atlas.png of the [provided template](https://github.com/EIRTeam/ph_modding/releases/tag/1.0).
+
+# How to
+
 Generally in order to be able to use an icon pack, only three things are required.
 
 * An icon_pack.json definition file: This file is used internally to build icon packs and let the game know which graphics should be assigned for which note types.
